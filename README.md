@@ -72,7 +72,7 @@ Open Git Bash in your local working directory.
 *Illustrative terminal session.*
 
 ```bash
-git clone https://github.com/MEDASANI-CHARAN/aws-explore-credits-automation.git
+git clone https://github.com/ManikanthaMkn/aws-explore-credits-automation.git
 cd aws-explore-credits-automation
 ls -la
 ```
